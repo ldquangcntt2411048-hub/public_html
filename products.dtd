@@ -1,0 +1,8 @@
+<!ELEMENT catalog (product+)>
+<!ELEMENT product (name, price, category, description?, image)> 
+<!ATTLIST product id ID #REQUIRED>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ATTLIST price currency CDATA #FIXED "VND">
+<!ELEMENT category (#PCDATA)>
+<!ELEMENT description (#PCDATA)>

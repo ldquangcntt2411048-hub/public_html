@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalog SYSTEM "products.dtd">
+<catalog>
+    <product id="p1">
+        <name>Samsung S26 Ultra</name>
+        <price currency="VND">30000000</price>
+        <category>Điện thoại</category>
+        <description>Màn hình 6.8 inch, RAM 12GB</description>
+    </product>
+    <product id="p2">
+        <name>Dell XPS 15</name>
+        <price currency="VND">45000000</price>
+        <category>Laptop</category>
+        <description>CPU Core i7, SSD 512GB</description>
+    </product>
+    <product id="p3">
+        <name>Sony WH-1000XM5</name>
+        <price currency="VND">9900000</price>
+        <category>Phụ kiện</category>
+        <description>Chống ồn đỉnh cao, pin 30h</description>
+    </product>
+    <product id="p4">
+        <name>Samsung Galaxy A27 5G</name>
+        <price currency="VND">10000000</price>
+        <category>Điện thoại</category>
+        <description>Màn hình 6.5 inch, Pin 5000mAh</description>
+    </product>
+    <product id="p5">
+        <name>MacBook Air M2</name>
+        <price currency="VND">27990000</price>
+        <category>Laptop</category>
+        <description>Chip M2, thiết kế mỏng nhẹ, pin 18h</description>
+    </product>
+    <product id="p6">
+        <name>IPhone 15 Pro</name>
+        <price currency="VND">25550000</price>
+        <category>Điện thoại</category>
+        <description>Chip A17 Pro, khung viền Titanium</description>
+    </product>
+</catalog>
